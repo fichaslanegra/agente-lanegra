@@ -1,1 +1,1 @@
-{"id": "crear-real-2", "crear_cuenta": {"mesa": "PRUEBA", "mesero": "09", "confirmar": "SI", "items": [{"idproducto": "21001", "cantidad": 1}]}}
+{"id": "crear-real-3", "crear_cuenta": {"mesa": "NN PRUEBA", "mesero": "09", "confirmar": "SI", "items": [{"idproducto": "00AL001", "cantidad": 1, "comentario": "BBQ"}, {"idproducto": "00AL002", "cantidad": 1, "comentario": "CHILTEPIN"}, {"idproducto": "18005", "cantidad": 1}]}}
